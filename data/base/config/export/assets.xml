@@ -14,7 +14,7 @@
 
 <!-- Add to Pools -->
 <Include File="pools/AssetList/AssetListPool.xml" />
-<Include File="pools/RewardPool/RewardPool-AllItems&Specialists.xml" />
+<Include File="pools/RewardPool/AllItemsSpecialists.xml" />
 
 <!-- Add to Traderpools --> 
 <Include File="pools/Traders/pools-legendary.xml" />
